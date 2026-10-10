@@ -2,7 +2,7 @@
 
 | 항목 | 내용 |
 | --- | --- |
-| 선행 조건 | [04. 데이터베이스](04-데이터베이스) 9단계 완료 (스키마, 기본 데이터) |
+| 선행 조건 | [04. 데이터베이스 서버](04.-데이터베이스-서버) 9단계 완료 (스키마, 기본 데이터) |
 | 작업 위치 | WAS Session Manager 세션 (`ec2-user`) |
 | 사용 파일 | [`db/test-data/generate_test_data.sql`](https://github.com/cldnn/petclinic-infra/blob/main/db/test-data/generate_test_data.sql), [`db/test-data/run_generate_data.sh`](https://github.com/cldnn/petclinic-infra/blob/main/db/test-data/run_generate_data.sh) |
 

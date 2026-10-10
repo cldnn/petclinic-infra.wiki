@@ -2,7 +2,7 @@
 
 | 항목 | 내용 |
 | --- | --- |
-| 선행 조건 | [02. 네트워크](02-네트워크) 완료, 패키지 버킷 `pet-prod-packages-s3` 존재 ([03](03-WAS-서버) 4-1단계) |
+| 선행 조건 | [02. 네트워크](02.-네트워크) 완료, 패키지 버킷 `pet-prod-packages-s3` 존재 ([03](03.-WAS) 4-1단계) |
 | 필요 권한 | 업로드: `pet-shared-web-group`, 설치: `pet-shared-sec-group-all-02` (Session Manager) |
 | 작업 위치 | 인터넷 PC, S3 콘솔, 부하 발생용 EC2 Session Manager 세션 |
 | 설치 버전 | k6 `v2.3.0`, Linux ARM64 압축 바이너리 |
