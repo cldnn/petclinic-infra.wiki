@@ -13,7 +13,7 @@
 | 2 | [네트워크](02.-네트워크) | VPC, 서브넷, 라우팅 테이블, 보안 그룹, VPC 엔드포인트 |
 | 3 | [WAS](03.-WAS) | WAS EC2 2대 (Java 8, Tomcat 9, WAR, CloudWatch 에이전트) |
 | 4 | [데이터베이스 서버](04.-데이터베이스-서버) | RDS MySQL, 애플리케이션 계정과 Secret, RDS Proxy, 초기 데이터 |
-| 5 | [WAS 기동과 내부 ALB](05.-WAS-기동과-내부-ALB) | Parameter Store 값, Tomcat 기동, 내부 ALB와 대상 그룹 |
+| 5 | [WAS 기동과 내부 ALB](05.-WAS-기동과-내부-ALB) | Parameter Store 값, Tomcat 기동, 내부 ALB와 대상 그룹, 정상 대상 수 경보 |
 | 6 | [WAS Auto Scaling](06.-WAS-Auto-Scaling) | WAS AMI, 시작 템플릿, Auto Scaling 그룹 |
 | 7 | [웹 서버](07.-웹-서버) | 웹 EC2 2대 (Apache 리버스 프록시) |
 | 8 | [외부 ALB와 웹 Auto Scaling](08.-외부-ALB와-웹-Auto-Scaling) | 외부 ALB와 대상 그룹, 웹 AMI, 시작 템플릿, Auto Scaling 그룹 |
